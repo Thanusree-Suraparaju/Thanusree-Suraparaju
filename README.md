@@ -1,4 +1,4 @@
-## Hi there 👋
+![Thanu banner](thanu-github-banner.png)
 
 <!--
 **Thanusree-Suraparaju/Thanusree-Suraparaju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
